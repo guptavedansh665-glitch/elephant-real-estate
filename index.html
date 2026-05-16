@@ -3,84 +3,276 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SkyCast | Premium Weather Experience</title>
-    <meta name="description" content="A premium weather application with real-time updates and stunning design.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <title>Elephant Real Estate | Premium 2 & 3 BHK Flats in Wakad</title>
+    <meta name="description" content="Discover thoughtfully designed 2 BHK & 3 BHK flats in Wakad at Elephant Real Estate, crafted for modern urban living.">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="app-container">
-        <header>
-            <div class="logo">SkyCast</div>
-            <div class="search-container">
-                <input type="text" id="city-input" placeholder="Search city..." autocomplete="off">
-                <button id="search-btn">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-                </button>
-            </div>
-        </header>
 
-        <main id="weather-display" class="hidden">
-            <section class="hero-section">
-                <div class="weather-main-info">
-                    <h1 id="city-name">--</h1>
-                    <div class="current-stats">
-                        <span id="current-temp" class="temp">--°</span>
-                        <div class="condition-wrapper">
-                            <span id="weather-condition">--</span>
-                            <span id="temp-range">H: --° L: --°</span>
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">ELEPHANT REAL ESTATE</a>
+            <ul class="nav-links">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#configuration">Configurations</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#location">Connectivity</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </div>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="container" style="display: flex; flex-wrap: wrap; width: 100%;">
+            <div class="hero-content">
+                <div class="hero-tags">
+                    <span class="tag">RERA No.: P52100048742</span>
+                    <span class="tag">Prime Wakad, Pune</span>
+                </div>
+                <h1>Premium 2 & 3 BHK Flats in Wakad, Pune</h1>
+                <p>Discover thoughtfully designed homes at Elephant Real Estate, crafted for modern urban living.</p>
+                <div class="hero-tags">
+                    <span class="tag" style="background: rgba(212, 175, 55, 0.2); border-color: var(--secondary); color: var(--secondary);">Starting ₹94.61 L*</span>
+                    <span class="tag">20+ Amenities</span>
+                </div>
+            </div>
+
+            <div class="lead-form-container">
+                <h3>Enquire Now</h3>
+                <p>Our expert will call you within 30 minutes.</p>
+                <form id="leadForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Get Details</button>
+                    <p style="font-size: 0.75rem; margin-top: 1rem; color: #888; text-align: center; margin-bottom: 0;">No spam. By submitting you agree to our privacy policy.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light" id="overview">
+        <div class="container">
+            <h2>Project Highlights</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">Elephant Real Estate offers premium 2 BHK flats in Wakad and spacious 3 BHK in Wakad, designed to elevate your lifestyle. Located in one of Pune's fastest-growing areas, this project ensures excellent connectivity to IT hubs, schools, and daily conveniences.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏢</div>
+                    <h3>Prime Location</h3>
+                    <p>Strategically located in Pune's fastest-growing suburb with excellent infrastructure.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Premium Flats</h3>
+                    <p>Thoughtfully designed luxury apartments for modern urban families seeking comfort.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚗</div>
+                    <h3>Excellent Connectivity</h3>
+                    <p>Easy access to Hinjewadi IT Park, Mumbai–Pune Expressway, and top malls.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📐</div>
+                    <h3>Modern Layouts</h3>
+                    <p>Smart space planning with natural ventilation, open kitchens, and contemporary aesthetics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="configuration">
+        <div class="container">
+            <h2>Choose Your Configuration</h2>
+            <p style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">Thoughtfully designed 2 & 3 BHK apartments offering the perfect blend of space, comfort, and luxury in prime Wakad.</p>
+            
+            <div class="config-grid">
+                <div class="config-card">
+                    <img src="./assets/interior_living.png" alt="2 BHK Apartment" class="config-img">
+                    <div class="config-content">
+                        <h3>2 BHK Luxury Apartment</h3>
+                        <p>Ideal for modern families seeking smart space & comfort.</p>
+                        
+                        <div class="config-details">
+                            <div class="detail-item">
+                                <span class="detail-value">752</span>
+                                <span class="detail-label">Sq.Ft.</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-value">2</span>
+                                <span class="detail-label">Baths</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-value text-gold">Ask Price</span>
+                            </div>
+                        </div>
+
+                        <ul class="config-list">
+                            <li>Vastu-compliant design with natural light</li>
+                            <li>Modular kitchen & premium fittings</li>
+                            <li>Access to all 20+ amenities</li>
+                        </ul>
+                        <button class="btn btn-outline" style="width: 100%" onclick="document.getElementById('hero').scrollIntoView()">Request Floor Plan</button>
+                    </div>
+                </div>
+
+                <div class="config-card">
+                    <img src="./assets/bedroom.png" alt="3 BHK Apartment" class="config-img">
+                    <div class="config-content">
+                        <h3>3 BHK Luxury Apartment</h3>
+                        <p>Spacious homes designed for comfort and lifestyle upgrade.</p>
+                        
+                        <div class="config-details">
+                            <div class="detail-item">
+                                <span class="detail-value">1094</span>
+                                <span class="detail-label">Sq.Ft.</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-value">3</span>
+                                <span class="detail-label">Baths</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-value text-gold">Ask Price</span>
+                            </div>
+                        </div>
+
+                        <ul class="config-list">
+                            <li>Extra-large living & dining area</li>
+                            <li>Master bedroom with walk-in wardrobe</li>
+                            <li>Access to all 20+ amenities</li>
+                        </ul>
+                        <button class="btn btn-primary" style="width: 100%" onclick="document.getElementById('hero').scrollIntoView()">Request Floor Plan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light" id="amenities">
+        <div class="container">
+            <h2>Lifestyle & Amenities</h2>
+            <p style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">Experience lifestyle living at Elephant Real Estate with 20+ world-class amenities designed for your comfort, wellness, and leisure.</p>
+
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <img src="./assets/amenity_pool.png" alt="Infinity Pool">
+                    <div class="amenity-overlay">
+                        <h4>Infinity Pool</h4>
+                    </div>
+                </div>
+                <!-- Reusing generated images for visual demonstration -->
+                <div class="amenity-item">
+                    <img src="./assets/hero_bg.png" alt="Clubhouse">
+                    <div class="amenity-overlay">
+                        <h4>Luxury Clubhouse</h4>
+                    </div>
+                </div>
+                <div class="amenity-item">
+                    <img src="./assets/interior_living.png" alt="Lounge">
+                    <div class="amenity-overlay">
+                        <h4>Resident Lounge</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="location">
+        <div class="container">
+            <h2>Prime Connectivity</h2>
+            <div class="location-content">
+                <div class="connectivity-info">
+                    <p style="margin-bottom: 2rem;">Strategically located in Prime Wakad, Elephant Real Estate offers seamless access to IT hubs, highways, schools, malls, and more.</p>
+                    
+                    <div class="connectivity-list">
+                        <div class="connect-item">
+                            <h4>📍 Strategic Connectivity</h4>
+                            <ul>
+                                <li><span>Mumbai-Pune Expy</span> <span>5 Min</span></li>
+                                <li><span>Bhumkar Chowk</span> <span>2 Min</span></li>
+                                <li><span>Baner</span> <span>10 Min</span></li>
+                            </ul>
+                        </div>
+                        <div class="connect-item">
+                            <h4>🏢 IT Hubs</h4>
+                            <ul>
+                                <li><span>Hinjewadi IT Park</span> <span>10 Min</span></li>
+                                <li><span>Balewadi High Street</span> <span>15 Min</span></li>
+                            </ul>
+                        </div>
+                        <div class="connect-item">
+                            <h4>🎓 Schools & Institutes</h4>
+                            <ul>
+                                <li><span>Euro School</span> <span>5 Min</span></li>
+                                <li><span>Indira Institute</span> <span>8 Min</span></li>
+                            </ul>
+                        </div>
+                        <div class="connect-item">
+                            <h4>🛍️ Leisure & Entertainment</h4>
+                            <ul>
+                                <li><span>Phoenix Mall</span> <span>10 Min</span></li>
+                                <li><span>Westend Mall</span> <span>15 Min</span></li>
+                            </ul>
                         </div>
                     </div>
                 </div>
-                <div class="weather-visual">
-                    <img id="weather-icon" src="" alt="Weather Icon">
+                <div class="map-container">
+                    <!-- Placeholder map iframe for layout purposes -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15126.790587747753!2d73.7554904!3d18.5991871!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b99ef7314227%3A0x7d63600ab80a22aa!2sWakad%2C%20Pimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1715858000000!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
-            </section>
-
-            <section class="details-grid">
-                <div class="detail-card glass">
-                    <span class="label">Humidity</span>
-                    <span id="humidity" class="value">--%</span>
-                </div>
-                <div class="detail-card glass">
-                    <span class="label">Wind Speed</span>
-                    <span id="wind-speed" class="value">-- km/h</span>
-                </div>
-                <div class="detail-card glass">
-                    <span class="label">Feels Like</span>
-                    <span id="feels-like" class="value">--°</span>
-                </div>
-                <div class="detail-card glass">
-                    <span class="label">UV Index</span>
-                    <span id="uv-index" class="value">--</span>
-                </div>
-            </section>
-
-            <section class="forecast-section">
-                <h2>7-Day Forecast</h2>
-                <div id="forecast-container" class="forecast-grid">
-                    <!-- Forecast items will be injected here -->
-                </div>
-            </section>
-        </main>
-
-        <div id="loader" class="loader-container hidden">
-            <div class="spinner"></div>
+            </div>
         </div>
+    </section>
 
-        <div id="error-message" class="error-container hidden">
-            <p>City not found. Please try again.</p>
+    <section class="section-padding bg-light" id="about">
+        <div class="container" style="text-align: center; max-width: 800px;">
+            <h2 style="margin-bottom: 1rem;">About Elephant Real Estate</h2>
+            <h4 class="text-gold" style="margin-bottom: 2rem;">A trusted name in Pune real estate</h4>
+            <p>"Developed by Elephant Real Estate, this project reflects a strong commitment to quality construction and customer-first values. Known for delivering reliable residential projects across Pune, we focus on smart design, timely delivery, and modern living standards."</p>
+            <p>Offering well-planned 2 BHK and spacious 3 BHK flats in Wakad, every project is designed to provide comfort, efficiency, and long-term value in a prime location.</p>
         </div>
+    </section>
 
-        <div id="welcome-message" class="welcome-container">
-            <h2>Welcome to SkyCast</h2>
-            <p>Search for a city to get started.</p>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 style="font-family: var(--font-heading); font-size: 1.5rem; color: #fff;">ELEPHANT <span class="text-gold">REAL ESTATE</span></h4>
+                    <p>Premium 2 & 3 BHK luxury apartments in Prime Wakad, Pune. Designed for modern urban living.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#overview">Overview</a>
+                    <a href="#configuration">Configuration</a>
+                    <a href="#amenities">Amenities</a>
+                    <a href="#location">Connectivity</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p>📍 Elephant Real Estate, Prime Wakad, Pune</p>
+                    <p>📞 <a href="tel:+919156218300" style="display:inline;">+91 9156218300</a></p>
+                    <p>✉️ sales@elephantrealestate.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>MahaRERA</h4>
+                    <p>Registration No.: P52100048742</p>
+                    <p>Available at: maharera.mahaonline.gov.in</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Disclaimer: The content is for information purposes only and does not constitute an offer to avail of any service. Prices mentioned are subject to change without notice and properties mentioned are subject to availability. Images are for representation purposes only.</p>
+                <p style="margin-top: 1rem;">© 2026 Elephant Real Estate.</p>
+            </div>
         </div>
-    </div>
+    </footer>
 
-    <script src="src.js"></script>
-    <script src="index.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
